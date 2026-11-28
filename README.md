@@ -10,6 +10,7 @@
 
 - ☁️ Building & experimenting on **AWS** — just got the free tier set up
 - 🛠️ Self-hosting my own services — recently set up a **VLESS Reality node on AWS**
+- 📡 Maintaining my own **Surge 6 ruleset** — [surge-rules](https://github.com/devdavonte/surge-rules)
 - 🌱 Learning by doing: cloud, Linux, networking, and deployment
 - 💡 Open to ideas, projects, and collabs
 
@@ -25,6 +26,9 @@
 
 **VLESS Reality node on AWS**
 Self-hosted, running, and stable — my first real cloud deployment.
+
+**[surge-rules](https://github.com/devdavonte/surge-rules) — my own Surge 6 ruleset**
+Own DOMAIN-SET ruleset, no forks. 7 domain lists (AI / streaming / Apple / China direct / reject / custom), plus my own CN+MY GeoIP Country.mmdb, rebuilt weekly. Default direct, only listed domains go through proxy.
 
 *More projects coming soon.*
 
