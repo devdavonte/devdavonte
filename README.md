@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there 👋, I'm Davonte Muller
 
-<!--
-**devdavonte/devdavonte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### `devdavonte` — builder, learner, self-hoster
 
-Here are some ideas to get you started:
+> I like building things that actually run — in the cloud, on a server, and in real life.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 What I'm up to
+
+- ☁️ Building & experimenting on **AWS** — just got the free tier set up
+- 🛠️ Self-hosting my own services — recently set up a **VLESS Reality node on AWS**
+- 🌱 Learning by doing: cloud, Linux, networking, and deployment
+- 💡 Open to ideas, projects, and collabs
+
+### 🧰 Tech I'm working with
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+
+### 📌 Featured
+
+**VLESS Reality node on AWS**
+Self-hosted, running, and stable — my first real cloud deployment.
+
+*More projects coming soon.*
+
+---
+
+### 📊 GitHub Stats
+
+![Davonte's GitHub stats](https://github-readme-stats.vercel.app/api?username=devdavonte&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=devdavonte&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📫 Reach me
+
+- GitHub: [@devdavonte](https://github.com/devdavonte)
+- Email: mullerdavonte@gmail.com
+
+---
+
+*Thanks for stopping by — star a repo if you like what you see ⭐*
