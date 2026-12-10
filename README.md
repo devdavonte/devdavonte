@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Davonte Muller
+# Hi there 👋
 
 ### `devdavonte` — builder, learner, self-hoster
 
